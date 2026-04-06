@@ -11,7 +11,9 @@
 		"jsonwebtoken": "^9.0.3",
 		"mongoose": "^9.3.0",
 		"yup": "^1.7.1",
-		"zod": "^4.3.6"
+		"zod": "^4.3.6",
+		"ts-node": "^10.9.2",
+		"typescript": "^5.9.3"
 	},
 	"devDependencies": {
 		"@types/bcrypt": "^6.0.0",
@@ -19,9 +21,8 @@
 		"@types/express": "^5.0.6",
 		"@types/jsonwebtoken": "^9.0.10",
 		"@types/node": "^25.5.0",
-		"nodemon": "^3.1.14",
-		"ts-node": "^10.9.2",
-		"typescript": "^5.9.3"
+		"nodemon": "^3.1.14"
+		
 	},
 	"name": "weblamgom_server",
 	"version": "1.0.0",
